@@ -24,7 +24,7 @@
 
 <h2 align="center">˚₊‧ ✦ About Me ✦ ‧₊˚</h2>
 
-I'm an Electronics and Telecommunication Engineering **undergrad** interested in the intersection of **Analog VLSI, Mixed-Signal Design, Embedded Systems and Robotics.**
+I'm an Electronics and Telecommunication Engineering **undergrad** interested in the intersection of **Analog VLSI, Digital Design, Embedded Systems and Robotics.**
 
 I enjoy exploring electronic systems from the transistor and circuit level to complete hardware implementations, combining theoretical understanding with practical engineering.
 
