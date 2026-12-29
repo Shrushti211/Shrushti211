@@ -131,18 +131,10 @@ C · C++ · Python · SQL · Machine Learning · Artificial Intelligence
 
 <h2 align="center">˚₊‧ ✦ Currently Exploring ✦ ‧₊˚</h2>
 
-- **Analog VLSI:** MOSFET characteristics, CMOS inverter, current mirrors, differential amplifiers, operational amplifiers
-- **Mixed-Signal Design:** Analog and digital circuit integration, circuit-level analysis
-- **Semiconductor Devices:** MOS physics, device characteristics, transistor operation
-- **Digital Design:** Verilog, RTL architecture, FSMs, datapaths
-- **Embedded Systems:** Microcontrollers, sensor interfaces, hardware-software integration
-- **Robotics:** Actuation, control systems, sensor feedback
-- **AI / ML:** Machine learning fundamentals and intelligent system applications
-
-
-
-
-**UNDERSTAND THE CIRCUIT. DESIGN THE SYSTEM. BUILD THE FUTURE.**
+- **Mixed-Signal Design:** 
+- **Digital Design:** 
+- **Robotics:** 
+- **AI / ML:** 
 
 <sub>thanks for stepping through the portal ♡</sub>
 
