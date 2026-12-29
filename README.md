@@ -12,8 +12,13 @@
 />
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/♡_LinkedIn-C4B5FD?style=for-the-badge)](https://www.linkedin.com/in/shrushti-pandey)
-[![Email](https://img.shields.io/badge/✉_Email_Me-F9A8D4?style=for-the-badge)](mailto:shrushtipandey21@gmail.com)
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/%E2%99%A1_LinkedIn-C4B5FD?style=for-the-badge)](https://www.linkedin.com/in/shrushti-pandey)
+
+[![Email](https://img.shields.io/badge/%E2%9C%89_Email_Me-F9A8D4?style=for-the-badge)](mailto:shrushtipandey21@gmail.com)
+
+</div>
 
 <sub>✧ say hi, I'd love to connect ✧</sub>
 
