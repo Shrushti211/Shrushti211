@@ -24,7 +24,7 @@ I enjoy exploring electronic systems from the transistor and circuit level to co
 
 My goal is to develop a strong understanding of semiconductor circuits and electronic systems while building practical engineering solutions.
 
-<p align="center">⋆｡°✩ &nbsp; ⋆｡°✩ &nbsp; ⋆｡°✩</p>
+
 
 <h2 align="center">˚₊‧ ✦ Selected Work ✦ ‧₊˚</h2>
 
@@ -100,7 +100,7 @@ A configurable hardware accelerator project exploring memory-aware neural networ
 
 [Explore Repository →](https://github.com/Shrushti211/Edge-Core)
 
-<p align="center">⋆｡°✩ &nbsp; ⋆｡°✩ &nbsp; ⋆｡°✩</p>
+
 
 <h2 align="center">˚₊‧ ✦ Technical Arsenal ✦ ‧₊˚</h2>
 
@@ -116,7 +116,7 @@ STM32 · ESP32 · Arduino · Sensor Integration
 **Programming & AI/ML**<br/>
 C · C++ · Python · SQL · Machine Learning · Artificial Intelligence
 
-<p align="center">⋆｡°✩ &nbsp; ⋆｡°✩ &nbsp; ⋆｡°✩</p>
+
 
 <h2 align="center">˚₊‧ ✦ Currently Exploring ✦ ‧₊˚</h2>
 
@@ -128,7 +128,6 @@ C · C++ · Python · SQL · Machine Learning · Artificial Intelligence
 - **Robotics:** Actuation, control systems, sensor feedback
 - **AI / ML:** Machine learning fundamentals and intelligent system applications
 
-<p align="center">⋆｡°✩ &nbsp; ⋆｡°✩ &nbsp; ⋆｡°✩</p>
 
 <h2 align="center">˚₊‧ ✦ GitHub Activity ✦ ‧₊˚</h2>
 
