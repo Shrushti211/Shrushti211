@@ -4,14 +4,10 @@
 
 <br/>
 
-<h2 align="center">✦ WELCOME TO MY GITHUB PROFILE ✦</h2>
-
-<p align="center">
-Thank you for taking the time to visit my profile.<br/>
-Here, you'll find a selection of projects, technical explorations, and experiments that reflect my journey in engineering.<br/>
-I invite you to explore my work and follow along as I continue learning, developing, and building new ideas.
-</p>
-
+<img
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=D633FF&center=true&vCenter=true&width=1000&lines=✦+WELCOME+TO+MY+GITHUB+PROFILE+✦;Thank+you+for+visiting+my+profile;Here,+you'll+find+a+selection+of+projects,+technical+explorations,;and+experiments+that+reflect+my+journey+in+engineering."
+  alt="Welcome to my GitHub profile. Thank you for visiting. Explore my projects, technical explorations and engineering experiments."
+/>
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/♡_LinkedIn-C4B5FD?style=for-the-badge)](https://www.linkedin.com/in/shrushti-pandey)
