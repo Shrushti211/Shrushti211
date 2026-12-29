@@ -4,29 +4,31 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=D633FF&center=true&vCenter=true&width=750&lines=Exploring+Analog+and+Mixed-Signal+IC+Design.;Understanding+Circuits+at+the+Transistor+Level.;Designing+Digital+Systems+with+Verilog.;Building+Intelligent+Embedded+Systems.;Engineering+Ideas+Into+Working+Systems." alt="Exploring analog and mixed-signal IC design"/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-00F0FF?style=for-the-badge)](https://www.linkedin.com/in/shrushti-pandey)
-[![GitHub](https://img.shields.io/badge/GITHUB-FF2BD6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shrushti211)
+[![LinkedIn](https://img.shields.io/badge/♡_LinkedIn-C4B5FD?style=for-the-badge)](https://www.linkedin.com/in/shrushti-pandey)
+[![Email](https://img.shields.io/badge/✉_Email_Me-F9A8D4?style=for-the-badge)](mailto:YOUR_EMAIL@example.com)
+
+<sub>✧ say hi, I'd love to connect ✧</sub>
 
 </div>
 
-## 🌀 About Me
+<h2 align="center">˚₊‧ ✦ About Me ✦ ‧₊˚</h2>
 
-I'm an Electronics and Telecommunication Engineering **undergrad** interested in the intersection of **Analog VLSI, Mixed Signal Design, Digital VLSI, Embedded Systems and AIML.**
+I'm an Electronics and Telecommunication Engineering **undergrad** interested in the intersection of **Analog VLSI, Mixed-Signal Design, Embedded Systems and Robotics.**
 
 I enjoy exploring electronic systems from the transistor and circuit level to complete hardware implementations, combining theoretical understanding with practical engineering.
 
-- Exploring Analog CMOS Design, semiconductor devices and mixed signal circuits.
+- Exploring Analog CMOS Design, semiconductor devices and mixed-signal circuits.
 - Working with Verilog, FPGA and digital system design.
-- Building embedded systems using microcontrollers, sensors and hardware software integration.
-- Interested in, intelligent control systems and AI/ML applications.
+- Building embedded systems using microcontrollers, sensors and hardware-software integration.
+- Interested in robotics, intelligent control systems and AI/ML applications.
 
 My goal is to develop a strong understanding of semiconductor circuits and electronic systems while building practical engineering solutions.
 
----
+<p align="center">⋆｡°✩ &nbsp; ⋆｡°✩ &nbsp; ⋆｡°✩</p>
 
-## 🚀 Selected Engineering Projects
+<h2 align="center">˚₊‧ ✦ Selected Work ✦ ‧₊˚</h2>
 
-### 01 &nbsp; VAJRAHASTA
+### ✿ 01 &nbsp; VAJRAHASTA
 **AI-Powered Smart Modular Prosthetic Hand**
 
 An intelligent modular prosthetic system combining a tendon-driven mechanical architecture with multimodal AI, adaptive feedback and FPGA-based control.
@@ -34,14 +36,14 @@ An intelligent modular prosthetic system combining a tendon-driven mechanical ar
 The system explores the integration of multiple input modalities, sensor feedback and intelligent decision-making to enable responsive and adaptive prosthetic control.
 
 <details>
-<summary><b>Key Engineering Components</b></summary>
+<summary>✧ peek inside: <b>Key Engineering Components</b></summary>
 <br/>
 
 - **Mechanical Architecture:** Tendon-driven finger actuation designed to reduce mechanical complexity, weight and motor requirements.
 - **Multimodal AI:** Integration of EMG, computer vision and voice-based control inputs.
 - **Hybrid Decision Engine:** A unified decision-making architecture designed to interpret multiple input modalities and coordinate prosthetic actions.
-- **Adaptive Feedback:** Sensor based grip force regulation, object interaction monitoring and slip detection for better user independence and control.
-- **FPGA-Based Control:** Hardware control unit architecture for coordinating actuation, feedback and safety mechanisms.
+- **Adaptive Feedback:** Sensor-based grip force regulation, object interaction monitoring and slip detection.
+- **FPGA-Based Control:** Hardware control architecture for coordinating actuation, feedback and safety mechanisms.
 - **Safety Monitoring:** Fault detection, temperature monitoring, grip protection and emergency handling.
 
 </details>
@@ -50,7 +52,7 @@ The system explores the integration of multiple input modalities, sensor feedbac
 
 <br/>
 
-### 02 &nbsp; SMART HELMET
+### ✿ 02 &nbsp; SMART HELMET
 **Intelligent Rider Safety and Emergency Communication System**
 
 An embedded rider-safety platform integrating helmet-side sensing, location tracking, GSM communication and a companion mobile application to support emergency detection and response.
@@ -58,7 +60,7 @@ An embedded rider-safety platform integrating helmet-side sensing, location trac
 Designed to connect real-world sensor inputs with mobile-based monitoring and emergency notifications.
 
 <details>
-<summary><b>Key Engineering Components</b></summary>
+<summary>✧ peek inside: <b>Key Engineering Components</b></summary>
 <br/>
 
 - **Embedded Controller:** Microcontroller-based system coordinating sensor acquisition and safety-related operations.
@@ -76,13 +78,13 @@ Designed to connect real-world sensor inputs with mobile-based monitoring and em
 
 <br/>
 
-### 03 &nbsp; EDGE-CORE
+### ✿ 03 &nbsp; EDGE-CORE
 **Memory-Aware Neural Network Hardware Accelerator**
 
 A configurable hardware accelerator project exploring memory-aware neural network inference through efficient computation and hardware architecture.
 
 <details>
-<summary><b>Architectural Direction</b></summary>
+<summary>✧ peek inside: <b>Architectural Direction</b></summary>
 <br/>
 
 - 8×8 Systolic Array Architecture
@@ -98,9 +100,9 @@ A configurable hardware accelerator project exploring memory-aware neural networ
 
 [Explore Repository →](https://github.com/Shrushti211/Edge-Core)
 
----
+<p align="center">⋆｡°✩ &nbsp; ⋆｡°✩ &nbsp; ⋆｡°✩</p>
 
-## ⚡ Technical Arsenal
+<h2 align="center">˚₊‧ ✦ Technical Arsenal ✦ ‧₊˚</h2>
 
 **Analog & Mixed-Signal Design**<br/>
 Analog CMOS · MOSFET Devices · Circuit Design · LTspice
@@ -114,9 +116,9 @@ STM32 · ESP32 · Arduino · Sensor Integration
 **Programming & AI/ML**<br/>
 C · C++ · Python · SQL · Machine Learning · Artificial Intelligence
 
----
+<p align="center">⋆｡°✩ &nbsp; ⋆｡°✩ &nbsp; ⋆｡°✩</p>
 
-## 🔭 Currently Exploring
+<h2 align="center">˚₊‧ ✦ Currently Exploring ✦ ‧₊˚</h2>
 
 - **Analog VLSI:** MOSFET characteristics, CMOS inverter, current mirrors, differential amplifiers, operational amplifiers
 - **Mixed-Signal Design:** Analog and digital circuit integration, circuit-level analysis
@@ -126,9 +128,9 @@ C · C++ · Python · SQL · Machine Learning · Artificial Intelligence
 - **Robotics:** Actuation, control systems, sensor feedback
 - **AI / ML:** Machine learning fundamentals and intelligent system applications
 
----
+<p align="center">⋆｡°✩ &nbsp; ⋆｡°✩ &nbsp; ⋆｡°✩</p>
 
-## 📡 GitHub Activity
+<h2 align="center">˚₊‧ ✦ GitHub Activity ✦ ‧₊˚</h2>
 
 <div align="center">
 
@@ -138,5 +140,7 @@ C · C++ · Python · SQL · Machine Learning · Artificial Intelligence
 <br/><br/>
 
 **UNDERSTAND THE CIRCUIT. DESIGN THE SYSTEM. BUILD THE FUTURE.**
+
+<sub>thanks for stepping through the portal ♡</sub>
 
 </div>
