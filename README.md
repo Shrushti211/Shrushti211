@@ -7,7 +7,7 @@
 <br/>
 
 <img
-  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=D633FF&center=true&vCenter=true&width=1100&lines=%E2%9C%A6+WELCOME+TO+MY+GITHUB+PROFILE+%E2%9C%A6;Thank+you+for+visiting+my+profile;Here%2C+you%27ll+find+a+selection+of+projects%2C+technical+explorations%2C;and+experiments+that+reflect+my+journey+in+engineering."
+  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=4500&pause=900&color=D633FF&center=true&vCenter=true&width=1100&lines=%E2%9C%A6+WELCOME+TO+MY+GITHUB+PROFILE+%E2%9C%A6;Thank+you+for+visiting+my+profile;Here%2C+you%27ll+find+a+selection+of+projects%2C+technical+explorations%2C;and+experiments+that+reflect+my+journey+in+engineering."
   alt="Welcome to my GitHub profile"
 />
 <br/>
