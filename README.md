@@ -4,23 +4,13 @@
 
 <br/>
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 130" width="760" height="130" role="img" aria-label="Welcome to my GitHub profile">
-<style>
-.p{transform-origin:380px 65px;opacity:0;animation:pop 16s 3.2s infinite both}
-.p2{animation-delay:7.2s}.p3{animation-delay:11.2s}.p4{animation-delay:15.2s}
-@keyframes pop{0%{transform:scale(.01) rotate(-10deg);opacity:0;animation-timing-function:cubic-bezier(.2,.9,.25,1.08)}2%{opacity:1}6%,21%{transform:scale(1) rotate(0deg);opacity:1;animation-timing-function:ease-in}25%,100%{transform:scale(.01) rotate(10deg);opacity:0}}
-text{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;text-anchor:middle;fill:#FFF1DC;font-size:21px}
-.h{font-size:26px;letter-spacing:2px}
-.still{display:none}
-@media (prefers-reduced-motion:reduce){.p{display:none}.still{display:inline}}
-</style>
-<rect width="760" height="130" rx="16" fill="#0A2A30"/>
-<g class="p"><text class="h" x="380" y="66">✦ WELCOME TO MY GITHUB PROFILE ✦</text><rect x="356" y="86" width="48" height="3" rx="1.5" fill="#F08A72"/></g>
-<g class="p p2"><text x="380" y="72">Thank you for taking the time to visit my profile.</text></g>
-<g class="p p3"><text x="380" y="56">Here, you'll find a selection of projects, technical explorations,</text><text x="380" y="88">and experiments that reflect my journey in engineering.</text></g>
-<g class="p p4"><text x="380" y="56">I invite you to explore my work and follow along as I continue</text><text x="380" y="88">learning, developing, and building new ideas.</text></g>
-<g class="still"><text class="h" x="380" y="56">✦ WELCOME TO MY GITHUB PROFILE ✦</text><text x="380" y="92">Thank you for taking the time to visit my profile.</text></g>
-</svg>
+<h2 align="center">✦ WELCOME TO MY GITHUB PROFILE ✦</h2>
+
+<p align="center">
+Thank you for taking the time to visit my profile.<br/>
+Here, you'll find a selection of projects, technical explorations, and experiments that reflect my journey in engineering.<br/>
+I invite you to explore my work and follow along as I continue learning, developing, and building new ideas.
+</p>
 
 <br/>
 
