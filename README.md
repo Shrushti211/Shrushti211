@@ -11,14 +11,14 @@
 
 ## 🌀 About Me
 
-I'm an Electronics and Telecommunication Engineering **undergrad** interested in the intersection of **Analog VLSI, Mixed-Signal Design, Embedded Systems and Robotics.**
+I'm an Electronics and Telecommunication Engineering **undergrad** interested in the intersection of **Analog VLSI, Mixed Signal Design, Digital VLSI, Embedded Systems and AIML.**
 
 I enjoy exploring electronic systems from the transistor and circuit level to complete hardware implementations, combining theoretical understanding with practical engineering.
 
-- Exploring Analog CMOS Design, semiconductor devices and mixed-signal circuits.
+- Exploring Analog CMOS Design, semiconductor devices and mixed signal circuits.
 - Working with Verilog, FPGA and digital system design.
-- Building embedded systems using microcontrollers, sensors and hardware-software integration.
-- Interested in robotics, intelligent control systems and AI/ML applications.
+- Building embedded systems using microcontrollers, sensors and hardware software integration.
+- Interested in, intelligent control systems and AI/ML applications.
 
 My goal is to develop a strong understanding of semiconductor circuits and electronic systems while building practical engineering solutions.
 
@@ -40,8 +40,8 @@ The system explores the integration of multiple input modalities, sensor feedbac
 - **Mechanical Architecture:** Tendon-driven finger actuation designed to reduce mechanical complexity, weight and motor requirements.
 - **Multimodal AI:** Integration of EMG, computer vision and voice-based control inputs.
 - **Hybrid Decision Engine:** A unified decision-making architecture designed to interpret multiple input modalities and coordinate prosthetic actions.
-- **Adaptive Feedback:** Sensor-based grip force regulation, object interaction monitoring and slip detection.
-- **FPGA-Based Control:** Hardware control architecture for coordinating actuation, feedback and safety mechanisms.
+- **Adaptive Feedback:** Sensor based grip force regulation, object interaction monitoring and slip detection for better user independence and control.
+- **FPGA-Based Control:** Hardware control unit architecture for coordinating actuation, feedback and safety mechanisms.
 - **Safety Monitoring:** Fault detection, temperature monitoring, grip protection and emergency handling.
 
 </details>
