@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="portal2.svg" width="100%" alt="Shrushti Pandey: Analog VLSI, Mixed-Signal, Embedded Systems"/>
+<img src="portal2.svg" width="100%" alt="Shrushti Pandey: Analog VLSI, Digital Design, Embedded Systems"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=D633FF&center=true&vCenter=true&width=750&lines=Exploring+Analog+and+Mixed-Signal+IC+Design.;Understanding+Circuits+at+the+Transistor+Level.;Designing+Digital+Systems+with+Verilog.;Building+Intelligent+Embedded+Systems.;Engineering+Ideas+Into+Working+Systems." alt="Exploring analog and mixed-signal IC design"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=D633FF&center=true&vCenter=true&width=850&lines=Exploring+Analog+VLSI+and+CMOS+Circuit+Design.;Understanding+Semiconductor+Devices+and+Transistor-Level+Circuits.;Building+Embedded+Systems+and+Robotics.;Exploring+Digital+Design+and+Computer+Architecture.;Turning+Engineering+Concepts+Into+Practical+Systems." alt="Exploring Analog VLSI, CMOS design, embedded systems, digital design and computer architecture"/>
+
 
 [![LinkedIn](https://img.shields.io/badge/♡_LinkedIn-C4B5FD?style=for-the-badge)](https://www.linkedin.com/in/shrushti-pandey)
 [![Email](https://img.shields.io/badge/✉_Email_Me-F9A8D4?style=for-the-badge)](mailto:YOUR_EMAIL@example.com)
