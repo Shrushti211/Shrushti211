@@ -131,10 +131,10 @@ C · C++ · Python · SQL · Machine Learning · Artificial Intelligence
 
 <h2 align="center">˚₊‧ ✦ Currently Exploring ✦ ‧₊˚</h2>
 
-- **Mixed-Signal Design:** 
-- **Digital Design:** 
-- **Robotics:** 
-- **AI / ML:** 
+- **Mixed-Signal Design** 
+- **Digital Design** 
+- **Robotics** 
+- **AI / ML** 
 
 <sub>thanks for stepping through the portal ♡</sub>
 
