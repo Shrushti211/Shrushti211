@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="portal.svg" width="100%" alt="Shrushti Pandey: Analog VLSI, Mixed-Signal, Embedded Systems"/>
+<img src="portal2.svg" width="100%" alt="Shrushti Pandey: Analog VLSI, Mixed-Signal, Embedded Systems"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=D633FF&center=true&vCenter=true&width=750&lines=Exploring+Analog+and+Mixed-Signal+IC+Design.;Understanding+Circuits+at+the+Transistor+Level.;Designing+Digital+Systems+with+Verilog.;Building+Intelligent+Embedded+Systems.;Engineering+Ideas+Into+Working+Systems." alt="Exploring analog and mixed-signal IC design"/>
 
