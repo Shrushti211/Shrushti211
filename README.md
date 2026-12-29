@@ -2,11 +2,11 @@
 
 <img src="portal2.svg" width="100%" alt="Shrushti Pandey: Analog VLSI, Digital Design, Embedded Systems"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=D633FF&center=true&vCenter=true&width=850&lines=Analog+VLSI+and+CMOS+Circuit+Design.;Semiconductor+Devices+and+Transistor-Level+Circuits.;Embedded+Systems+and+Robotics.;Digital+Design.;" alt="Exploring Analog VLSI, CMOS design, embedded systems, digital design and computer architecture"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=D633FF&center=true&vCenter=true&width=850&lines=Analog+VLSI+and+CMOS+Circuit+Design.;Embedded+Systems+and+Robotics.;Digital+Design.;" alt="Exploring Analog VLSI, CMOS design, embedded systems, digital design"/>
 
 
 [![LinkedIn](https://img.shields.io/badge/♡_LinkedIn-C4B5FD?style=for-the-badge)](https://www.linkedin.com/in/shrushti-pandey)
-[![Email](https://img.shields.io/badge/✉_Email_Me-F9A8D4?style=for-the-badge)](mailto:YOUR_EMAIL@example.com)
+[![Email](https://img.shields.io/badge/✉_Email_Me-F9A8D4?style=for-the-badge)](mailto:shrushtipandey21@gmail.com)
 
 <sub>✧ say hi, I'd love to connect ✧</sub>
 
