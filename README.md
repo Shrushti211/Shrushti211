@@ -140,14 +140,7 @@ C · C++ · Python · SQL · Machine Learning · Artificial Intelligence
 - **AI / ML:** Machine learning fundamentals and intelligent system applications
 
 
-<h2 align="center">˚₊‧ ✦ GitHub Activity ✦ ‧₊˚</h2>
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shrushti211&show_icons=true&hide_border=true&title_color=00F0FF&icon_color=FF2BD6&text_color=E9E4FF&bg_color=05010F" alt="GitHub stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shrushti211&layout=compact&hide_border=true&title_color=FF2BD6&text_color=E9E4FF&bg_color=05010F" alt="Top languages"/>
-
-<br/><br/>
 
 **UNDERSTAND THE CIRCUIT. DESIGN THE SYSTEM. BUILD THE FUTURE.**
 
